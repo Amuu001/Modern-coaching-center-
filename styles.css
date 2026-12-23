@@ -160,3 +160,25 @@ body {
     font-size: 21px;
   }
 }
+
+.auth-screen {
+  background:
+    linear-gradient(
+      135deg,
+      rgba(255, 170, 115, .42),
+      rgba(235, 160, 190, .40),
+      rgba(130, 195, 145, .38)
+    ),
+    url("https://images.unsplash.com/photo-1507842217343-583bb7270b66?w=1600")
+    center/cover no-repeat !important;
+  min-height: 100vh;
+}
+
+.auth-card {
+  background: rgba(255,255,255,.23) !important;
+  backdrop-filter: blur(22px) saturate(150%) !important;
+  -webkit-backdrop-filter: blur(22px) saturate(150%) !important;
+  border: 1.5px solid rgba(255,255,255,.75) !important;
+  box-shadow: 0 20px 60px rgba(70,45,35,.22) !important;
+}
+
