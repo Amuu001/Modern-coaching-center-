@@ -1,16 +1,24 @@
-<!doctype html>
+
+<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Modern Coaching Centre - classes 6 to 12, notes, video lectures and online tests.">
+  <meta name="theme-color" content="#fff8ec">
+  <meta name="description" content="Modern Coaching Centre - Classes 6 to 12">
   <title>Modern Coaching Centre</title>
   <link rel="stylesheet" href="styles.css">
 </head>
+
 <body>
   <header class="topbar">
-    <a class="brand" href="#" data-page="home"><span class="brand-mark">M</span><span>Modern <b>Coaching Centre</b></span></a>
+    <a class="brand" href="#" data-page="home">
+      <span class="brand-mark">M</span>
+      <span>Modern <b>Coaching Centre</b></span>
+    </a>
+
     <button class="menu-toggle" id="menuToggle" aria-label="Open menu">☰</button>
+
     <nav id="mainNav">
       <a href="#" data-page="home">Home</a>
       <a href="#" data-page="classes">Classes</a>
@@ -21,13 +29,31 @@
     </nav>
   </header>
 
-  <main id="app" class="container" aria-live="polite"></main>
+  <main id="app" class="container" aria-live="polite">
+    <div class="loading-screen">
+      <div class="loader"></div>
+      <p>Loading Modern Coaching Centre...</p>
+    </div>
+  </main>
 
   <footer class="footer">
-    <div><b>Modern Coaching Centre</b><p>Learn Today, Shine Tomorrow!</p></div>
-    <div class="footer-links"><a href="#" data-page="classes">Classes</a><a href="#" data-page="contact">Contact</a><a href="#" data-page="login">Login</a></div>
-    <small>© <span id="year"></span> Modern Coaching Centre. Demo website.</small>
+    <div>
+      <b>Modern Coaching Centre</b>
+      <p>Learn Today, Shine Tomorrow!</p>
+    </div>
+
+    <div class="footer-links">
+      <a href="#" data-page="classes">Classes</a>
+      <a href="#" data-page="contact">Contact</a>
+      <a href="#" data-page="login">Login</a>
+    </div>
+
+    <small>
+      © <span id="year"></span> Modern Coaching Centre. All rights reserved.
+    </small>
   </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
   <script src="app.js"></script>
 </body>
 </html>
