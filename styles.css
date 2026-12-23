@@ -1,58 +1,79 @@
 
 * {
   box-sizing: border-box;
+  margin: 0;
+  padding: 0;
 }
 
-body {
-  margin: 0;
+html, body {
+  width: 100%;
+  min-height: 100%;
+  overflow-x: hidden;
   font-family: Arial, sans-serif;
   color: #68452f;
+  -webkit-text-size-adjust: 100%;
+}
+
+button, input, select {
+  font: inherit;
+}
+
+#app {
+  width: 100%;
+  min-height: 100vh;
 }
 
 .auth-screen {
   min-height: 100vh;
+  min-height: 100dvh;
+  width: 100%;
   display: flex;
   justify-content: center;
   align-items: center;
-  padding: 20px;
+  padding: 18px 12px;
+  position: relative;
+  overflow: hidden;
   background:
-    radial-gradient(circle at 10% 15%, #ffb77e, transparent 40%),
-    radial-gradient(circle at 90% 20%, #f3a9c4, transparent 40%),
-    radial-gradient(circle at 80% 90%, #9bdab0, transparent 40%),
-    linear-gradient(135deg, #fff0d9, #f7dfe9, #dff1df);
+    linear-gradient(135deg,rgba(255,174,120,.45),rgba(235,165,195,.40),rgba(135,200,150,.42)),
+    url("https://images.unsplash.com/photo-1507842217343-583bb7270b66?w=1600")
+    center/cover no-repeat;
 }
 
 .auth-card {
+  position: relative;
   width: 100%;
-  max-width: 465px;
-  padding: 32px 25px;
-  border: 1px solid rgba(255,255,255,.85);
-  border-radius: 30px;
-  background: rgba(255,255,255,.35);
-  backdrop-filter: blur(25px);
-  -webkit-backdrop-filter: blur(25px);
-  box-shadow: 0 25px 65px rgba(104,69,47,.2);
+  max-width: 430px;
+  margin: auto;
+  padding: 28px 22px;
+  border-radius: 28px;
+  border: 1.5px solid rgba(255,255,255,.8);
+  background: rgba(255,255,255,.27);
+  backdrop-filter: blur(25px) saturate(150%);
+  -webkit-backdrop-filter: blur(25px) saturate(150%);
+  box-shadow: 0 20px 60px rgba(70,45,35,.23);
 }
 
 .brand {
   text-align: center;
-  margin-bottom: 25px;
+  margin-bottom: 24px;
 }
 
 .brand-logo {
-  width: 65px;
-  height: 65px;
-  margin: auto auto 12px;
+  width: 62px;
+  height: 62px;
   display: grid;
   place-items: center;
+  margin: 0 auto 12px;
   border-radius: 20px;
+  background: linear-gradient(135deg,#ff9d52,#e97985,#8bc995);
   color: white;
   font-size: 30px;
-  background: linear-gradient(135deg,#ff9d52,#e97985,#8bc995);
+  font-weight: bold;
 }
 
 .brand h1 {
-  font-size: 24px;
+  font-size: clamp(20px,5vw,25px);
+  margin-bottom: 7px;
 }
 
 .brand p {
@@ -61,19 +82,20 @@ body {
 
 .tabs {
   display: flex;
+  gap: 5px;
   padding: 5px;
+  margin-bottom: 23px;
   border-radius: 50px;
   background: rgba(255,255,255,.4);
-  margin-bottom: 25px;
 }
 
 .tabs button {
   flex: 1;
-  padding: 13px;
-  border: 0;
+  padding: 13px 8px;
+  border: none;
   border-radius: 40px;
-  background: transparent;
   color: #68452f;
+  background: transparent;
   font-weight: bold;
 }
 
@@ -87,98 +109,140 @@ body {
   margin-bottom: 20px;
 }
 
+.form-title h2 {
+  font-size: 23px;
+  margin-bottom: 6px;
+}
+
+.form-title p {
+  font-size: 13px;
+}
+
 .field {
-  margin-bottom: 17px;
+  margin-bottom: 15px;
 }
 
 .field label {
   display: block;
-  margin-bottom: 8px;
+  margin-bottom: 7px;
+  font-size: 13px;
   font-weight: bold;
 }
 
 .field input,
 .field select {
   width: 100%;
+  min-width: 0;
   padding: 14px;
-  border: 1px solid white;
-  border-radius: 15px;
-  background: rgba(255,255,255,.48);
-  color: #68452f;
+  border: 1px solid rgba(255,255,255,.9);
+  border-radius: 14px;
   outline: none;
+  color: #68452f;
+  background: rgba(255,255,255,.45);
+}
+
+.field input:focus,
+.field select:focus {
+  border-color: #e97985;
+  box-shadow: 0 0 0 3px rgba(233,121,133,.15);
 }
 
 .primary-btn {
   width: 100%;
   padding: 15px;
-  border: 0;
+  border: 1px solid rgba(255,255,255,.7);
   border-radius: 50px;
   color: white;
   font-weight: bold;
   background: linear-gradient(110deg,#ff9d52,#e97985,#8bc995);
+  box-shadow: 0 8px 22px rgba(190,100,80,.25);
 }
 
 .switch-text {
+  margin-top: 18px;
   text-align: center;
   font-size: 13px;
-  margin-top: 20px;
 }
 
 .switch-text button {
-  border: 0;
-  background: transparent;
+  border: none;
   color: #b64f50;
   font-weight: bold;
+  background: transparent;
 }
 
 .message {
   padding: 12px;
+  margin-bottom: 12px;
   border-radius: 12px;
-  background: rgba(255,255,255,.6);
+  background: rgba(255,255,255,.65);
+  font-size: 13px;
 }
 
 .dashboard {
   min-height: 100vh;
-  padding: 20px;
+  padding: 18px;
   background: linear-gradient(135deg,#fff1df,#f7e3eb,#e3f2e2);
 }
 
-.dashboard-card {
-  padding: 22px;
-  margin-bottom: 16px;
-  border-radius: 22px;
-  background: rgba(255,255,255,.5);
-  backdrop-filter: blur(20px);
+.dashboard-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 22px;
 }
 
-@media(max-width:520px) {
+.dashboard-card {
+  padding: 20px;
+  margin-bottom: 15px;
+  border: 1px solid white;
+  border-radius: 20px;
+  background: rgba(255,255,255,.5);
+  backdrop-filter: blur(18px);
+}
+
+.dashboard button.secondary {
+  padding: 10px 17px;
+  border: 0;
+  border-radius: 30px;
+  color: white;
+  background: #a94332;
+}
+
+.student-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 0;
+  border-bottom: 1px solid #ddd;
+}
+
+.student-row button {
+  padding: 8px 12px;
+  border: 0;
+  border-radius: 20px;
+  color: white;
+  background: #78ad82;
+}
+
+.student-row button.reject {
+  background: #c96a62;
+}
+
+@media(max-width:480px) {
+  .auth-screen {
+    padding: 12px;
+  }
+
   .auth-card {
-    padding: 24px 17px;
+    padding: 23px 16px;
+    border-radius: 24px;
   }
 
   .brand h1 {
     font-size: 21px;
   }
 }
-
-.auth-screen {
-  background:
-    linear-gradient(
-      135deg,
-      rgba(255, 170, 115, .42),
-      rgba(235, 160, 190, .40),
-      rgba(130, 195, 145, .38)
-    ),
-    url("https://images.unsplash.com/photo-1507842217343-583bb7270b66?w=1600")
-    center/cover no-repeat !important;
-  min-height: 100vh;
-}
-
-.auth-card {
-  background: rgba(255,255,255,.23) !important;
-  backdrop-filter: blur(22px) saturate(150%) !important;
-  -webkit-backdrop-filter: blur(22px) saturate(150%) !important;
-  border: 1.5px solid rgba(255,255,255,.75) !important;
-  box-shadow: 0 20px 60px rgba(70,45,35,.22) !important;
-}
-
